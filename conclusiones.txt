@@ -1,0 +1,17 @@
+Conclusiones - Ejercicio 1: Prueba de carga al servicio de login
+
+Durante la ejecución de la prueba con 7 hilos por segundo durante un periodo de 60 segundos, se obtuvo un rendimiento promedio de 23.5 transacciones por segundo (TPS), superando el objetivo mínimo de 20 TPS establecido.
+
+Hallazgos relevantes:
+
+1. Rendimiento sostenido: La prueba demostró un comportamiento estable, sin caídas abruptas ni interrupciones en la generación de carga.
+
+2. Tiempo de respuesta: Las muestras se mantuvieron mayoritariamente por debajo del umbral de 1.5 segundos. Este cumplimiento fue validado mediante el uso del componente Duration Assertion.
+
+3. Tasa de error: No se detectaron errores significativos durante la prueba es decir un 0.0%, lo que indica que el sistema respondió correctamente a la carga establecida.
+
+4. Uso de datos variables: Se utilizó un archivo CSV con credenciales de acceso, lo cual permitió simular escenarios realistas de autenticación con diferentes usuarios.
+
+Conclusión general:
+
+El servicio de login fue capaz de responder de manera estable y eficiente ante una carga de 7 usuarios concurrentes por segundo, manteniendo un TPS promedio de 23.5, sin exceder los tiempos de respuesta ni presentar errores mayores. El sistema cumple adecuadamente con los criterios establecidos para esta prueba.

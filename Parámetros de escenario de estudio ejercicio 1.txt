@@ -1,0 +1,18 @@
+Parámetros de escenario de estudio ejercicio 1 
+
+- Objetivo: ≥ 20 TPS (transacciones por segundo
+- Tiempo máximo de respuesta: 1.5 segundos
+- Tasa de error permitida: < 3%
+
+Calculo de hilos 
+
+TPS deseado = 20
+TPS = Total de solicitudes / Duración (en segundos)
+Total de solicitudes = 20 * 60 = 1,200 solicitudes
+
+Numero de hilos = 6 hilos por segundo durante 60 segundos = ~ 1134 solicitudes 
+
+Numero de hilos para esta prueba = 7 hilos por segundo durante 60 segundos = ~ 1372 solicitudes
+
+ 
+
